@@ -20,9 +20,9 @@ public class Count_alphaDigitSpecial {
                 special++;
             }
         }
-        System.out.print(alpha+" ");
-        System.out.print(digits+" ");
-        System.out.print(special);
+        System.out.println("Alphabets: "+alpha+" ");
+        System.out.println("Digits: "+digits+" ");
+        System.out.println("Special characters: "+special);
         sc.close();
     }
 }
